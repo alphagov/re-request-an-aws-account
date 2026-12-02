@@ -15,6 +15,9 @@ module EmailValidator
     return true if email.end_with? '@pentestpartners.com'
     return true if email.end_with? '@ibca.org.uk'
     return true if email.end_with? '@nista.gov.uk'
+    return true if email.end_with? '@onegov.gov.uk'
+    return true if email.end_with? '@opmc.gov.uk'
+    return true if email.end_with? '@gca.gov.uk'
     false
   end
 
@@ -29,6 +32,9 @@ module EmailValidator
     return true if email.end_with? '@ipa.gov.uk'
     return true if email.end_with? '@ibca.org.uk'
     return true if email.end_with? '@nista.gov.uk'
+    return true if email.end_with? '@onegov.gov.uk'
+    return true if email.end_with? '@opmc.gov.uk'
+    return true if email.end_with? '@gca.gov.uk'
     false
   end
 
@@ -45,6 +51,9 @@ module EmailValidator
       /([a-z0-9.\-\']+@pentestpartners\.com,?\s*)/,
       /([a-z0-9.\-\']+@ibca\.org\.uk,?\s*)/,
       /([a-z0-9.\-\']+@nista\.gov\.uk,?\s*)/,
+      /([a-z0-9.\-\']+@onegov\.gov\.uk,?\s*)/,
+      /([a-z0-9.\-\']+@opmc\.gov\.uk,?\s*)/,
+      /([a-z0-9.\-\']+@gca\.gov\.uk,?\s*)/,
     )})+\z/
   end
 

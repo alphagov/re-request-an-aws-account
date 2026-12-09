@@ -1959,7 +1959,7 @@ GEM
       io-console (~> 0.5)
     request_store (1.7.0)
       rack (>= 1.4)
-    rexml (3.4.4)
+    rexml (3.4.5)
     sass-embedded (1.100.0)
       google-protobuf (~> 4.31)
       rake (>= 13)
@@ -2050,7 +2050,7 @@ DEPENDENCIES
   rack-session (~> 2.1.2)
   rack_session_access (~> 0.2.0)
   rails (~> 8.1.4.1)
-  rexml (~> 3.4.4)
+  rexml (~> 3.4.5)
   slop
   sprockets-rails (~> 3.5.2)
   tzinfo-data

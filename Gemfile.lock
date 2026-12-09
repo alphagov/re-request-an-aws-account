@@ -1790,7 +1790,7 @@ GEM
       rb-fsevent (~> 0.10, >= 0.10.3)
       rb-inotify (~> 0.9, >= 0.9.10)
     logger (1.7.0)
-    lograge (0.15.1)
+    lograge (0.16.0)
       actionpack (>= 4)
       activesupport (>= 4)
       logger
@@ -2038,7 +2038,7 @@ DEPENDENCIES
   dotenv-rails (~> 3.2.0)
   jwt (~> 3.3.0)
   listen (~> 3.10)
-  lograge (~> 0.15.1)
+  lograge (~> 0.16.0)
   logstash-event (~> 1.2.02)
   notifications-ruby-client (~> 6.5.1)
   octokit (~> 10.0.0)

@@ -18,7 +18,7 @@ gem 'rexml', '~> 3.5.3'
 gem 'tzinfo-data'
 gem 'csv'
 gem 'ostruct'
-gem 'jwt', '~> 3.5.0'
+gem 'jwt', '~> 3.6.0'
 gem 'puma', '~>8.2.1'
 gem 'rack-session', '~>2.1.2'
 
